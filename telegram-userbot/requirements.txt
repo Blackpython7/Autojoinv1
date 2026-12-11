@@ -1,0 +1,4 @@
+telethon
+py-tgcalls
+motor
+python-dotenv
